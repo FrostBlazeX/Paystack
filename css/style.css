@@ -73,6 +73,14 @@
   align-items: center;
 }
 
+.m-nav.m-nav--mobile-only .m-nav__trigger {
+  cursor: pointer;
+  display: inline-block;
+  position: relative;
+  z-index: 20;
+  margin: 10px 5px 10px 15px;
+}
+
 .u-has-dropdown {
   position: relative;
   perspective: 120px;
@@ -344,6 +352,7 @@
   background-repeat: no-repeat;
 }
 
+button,
 .p-btn {
   border: none;
   border-radius: 5px;
@@ -549,7 +558,7 @@ p.cl-text--summary {
 }
 
 .c-logos p {
-  font-size: 1.4rem;
+  font-size: 1.5rem;
   font-weight: 500;
   margin: 0 0 12px;
 }
@@ -571,7 +580,7 @@ p.cl-text--summary {
 .c-hero--vds {
   text-align: right;
   display: flex;
-  width: 450px;
+  width: 460px;
   align-items: center;
   cursor: pointer;
 }
@@ -586,13 +595,23 @@ p.cl-text--summary {
   height: 35px;
   border-radius: 50%;
   background: #0ba4db;
-  margin: 0 0 10px;
+  margin: 0 0 0 10px;
   padding: 0;
+  transition: all 0.25s cubic-bezier(0.17, 0.635, 0.54, 1.435);
   will-change: box-shadow;
   display: flex;
   align-items: center;
   justify-content: center;
   pointer-events: none;
+}
+
+.c-hero--vds .p-btn svg {
+  padding-left: 0.6px;
+  pointer-events: none;
+}
+
+.c-hero--vds svg > path {
+  fill: #fff;
 }
 
 .section-features {
@@ -1303,6 +1322,10 @@ button.c-button--link .c-button__text .c-button.c-button--link .c-button__text {
   color: #0ba4db;
   margin-top: 10px;
   font-size: 1.6rem;
+}
+
+.c-hero--vds .u-mobile--only .p-button--reset svg > path {
+  fill: #0ba4db;
 }
 
 button--reset,
